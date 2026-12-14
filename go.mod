@@ -4,12 +4,12 @@ go 1.26.0
 
 require golang.org/x/oauth2 v0.38.0
 
-require go.yaml.in/yaml/v3 v3.0.5 // indirect
+require go.yaml.in/yaml/v3 v3.0.6 // indirect
 
 require (
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	github.com/sclevine/spec v1.4.0
-	golang.org/x/net v0.56.0 // indirect
-	golang.org/x/text v0.38.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
